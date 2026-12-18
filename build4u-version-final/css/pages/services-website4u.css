@@ -608,3 +608,121 @@ body.motion-paused #main.b4u-final-content *, body.motion-paused #main.b4u-final
 
 body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
 @media(max-width:782px){body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:46px}}
+
+/* Website4U service-page sections: clean cards, soft bands and border-free depth. */
+#main.b4u-final-content .website-section{position:relative;padding:100px 0}
+#main.b4u-final-content .website-inside,#main.b4u-final-content .website-connected,#main.b4u-final-content .website-packages,#main.b4u-final-content .website-faq{background:#FFFFFF}
+#main.b4u-final-content .website-process,#main.b4u-final-content .website-outcomes,#main.b4u-final-content .website-why{background:linear-gradient(180deg,#F4F7FB,#EEF3F9)}
+#main.b4u-final-content .website-section .section-head{margin-bottom:48px}
+#main.b4u-final-content .website-section .section-title,#main.b4u-final-content .website-why .section-title{color:#26364D}
+#main.b4u-final-content .website-section .section-copy,#main.b4u-final-content .website-why .section-copy{color:#5A6B82}
+#main.b4u-final-content .website-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#main.b4u-final-content .website-feature-card{min-width:0;padding:26px;border-radius:22px;background:#FFFFFF;box-shadow:0 18px 40px -16px rgba(11,22,38,.18),0 0 0 1px rgba(11,22,38,.06);transition:transform .25s ease,box-shadow .25s ease}
+#main.b4u-final-content .website-feature-card:hover{transform:translateY(-4px);box-shadow:0 22px 46px -16px rgba(11,22,38,.22),0 0 0 1px rgba(11,22,38,.07)}
+#main.b4u-final-content .website-feature-card .icon-box{width:54px;height:54px;margin-bottom:20px;border-radius:17px;background:#EEF3F9;box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 8px 20px -14px rgba(11,22,38,.22)}
+#main.b4u-final-content .website-feature-card h3,#main.b4u-final-content .tech-process-card h3,#main.b4u-final-content .website-package-card h3{margin:0 0 9px;color:#26364D;font-size:1.06rem;font-weight:600;letter-spacing:-.02em;line-height:1.3}
+#main.b4u-final-content .website-feature-card p,#main.b4u-final-content .tech-process-card p{margin:0;color:#5A6B82;font-size:.8rem;line-height:1.65}
+#main.b4u-final-content .website-process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+#main.b4u-final-content .website-process .tech-process-card{height:100%;padding:28px;border-radius:25px;background:#FFFFFF;box-shadow:0 18px 40px -16px rgba(11,22,38,.16),0 0 0 1px rgba(11,22,38,.05)}
+#main.b4u-final-content .website-process .tech-process-card>span{background:linear-gradient(145deg,#0096C7,#00708F);box-shadow:0 10px 20px -10px rgba(0,112,143,.42),inset 0 1px 0 rgba(255,255,255,.3)}
+#main.b4u-final-content .website-connected-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+#main.b4u-final-content .website-connected-copy .section-title{margin-bottom:20px}
+#main.b4u-final-content .website-hub-card{padding:38px;border-radius:22px;background:#FFFFFF;box-shadow:0 18px 40px -16px rgba(11,22,38,.18),0 0 0 1px rgba(11,22,38,.06)}
+#main.b4u-final-content .website-ecosystem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"whatsapp seo crm" ". hub ." "social marketing .";align-items:center;justify-items:center;gap:20px 14px;min-height:230px}
+#main.b4u-final-content .website-chip{display:inline-flex;align-items:center;justify-content:center;gap:9px;max-width:100%;min-height:46px;padding:10px 14px;border-radius:999px;background:#EEF3F9;color:#26364D;box-shadow:0 10px 24px -16px rgba(11,22,38,.28),0 0 0 1px rgba(11,22,38,.05);font-size:.78rem;font-weight:600;line-height:1.25;text-align:center}
+#main.b4u-final-content .website-chip svg{width:18px;height:18px;flex:0 0 18px;color:#00708F}
+#main.b4u-final-content .website-chip:nth-child(1){grid-area:whatsapp}
+#main.b4u-final-content .website-chip:nth-child(2){grid-area:seo}
+#main.b4u-final-content .website-chip:nth-child(3){grid-area:hub}
+#main.b4u-final-content .website-chip:nth-child(4){grid-area:social}
+#main.b4u-final-content .website-chip:nth-child(5){grid-area:marketing}
+#main.b4u-final-content .website-chip:nth-child(6){grid-area:crm}
+#main.b4u-final-content .website-chip--hub{min-height:52px;padding-inline:22px;background:linear-gradient(135deg,#0096C7,#00708F);color:#FFFFFF;box-shadow:0 14px 28px -14px rgba(0,112,143,.55),inset 0 1px 0 rgba(255,255,255,.24);font-size:.75rem;font-weight:700;letter-spacing:.08em;white-space:nowrap}
+#main.b4u-final-content .website-outcomes .section-head{margin-bottom:42px}
+#main.b4u-final-content .website-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#main.b4u-final-content .website-stat-card{display:flex;min-height:195px;flex-direction:column;align-items:center;justify-content:center;padding:26px 20px;border-radius:18px;background:#FFFFFF;box-shadow:0 18px 40px -16px rgba(11,22,38,.17),0 0 0 1px rgba(11,22,38,.05);text-align:center}
+#main.b4u-final-content .website-stat-card strong{color:#26364D;font-family:'IBM Plex Sans',sans-serif;font-size:2.5rem;font-weight:600;letter-spacing:-.045em;line-height:1.1}
+#main.b4u-final-content .website-stat-label{margin-top:8px;color:#5A6B82;font-size:.88rem}
+#main.b4u-final-content .website-illustrative{display:inline-flex;align-items:center;justify-content:center;margin-top:12px;padding:5px 9px;border-radius:999px;background:rgba(0,150,199,.1);color:#00708F;font-size:.6rem;font-weight:700;letter-spacing:.1em;line-height:1.2;text-transform:uppercase}
+#main.b4u-final-content .website-stat-note,#main.b4u-final-content .website-package-note{margin:22px auto 0;color:#5A6B82;font-size:.78rem;line-height:1.6;text-align:center}
+#main.b4u-final-content .website-package-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+#main.b4u-final-content .website-package-card{position:relative;display:flex;min-width:0;flex-direction:column;padding:30px 26px;border-radius:22px;background:#FFFFFF;box-shadow:0 18px 40px -16px rgba(11,22,38,.18),0 0 0 1px rgba(11,22,38,.06)}
+#main.b4u-final-content .website-package-card--featured{box-shadow:0 24px 52px -16px rgba(11,22,38,.24),0 0 0 1px rgba(11,22,38,.07),inset 0 4px 0 #0096C7}
+#main.b4u-final-content .website-package-tag{align-self:flex-start;margin:0 0 16px;padding:6px 10px;border-radius:999px;background:#EEF3F9;color:#00708F;font-size:.66rem;font-weight:700;letter-spacing:.04em}
+#main.b4u-final-content .website-package-fit{min-height:1.65em;margin:0 0 20px;color:#5A6B82;font-size:.8rem;line-height:1.6}
+#main.b4u-final-content .website-price{display:flex;align-items:baseline;gap:8px;margin-bottom:0}
+#main.b4u-final-content .website-price strong{color:#26364D;font-family:'IBM Plex Sans',sans-serif;font-size:2rem;font-weight:600;letter-spacing:-.04em;line-height:1.15}
+#main.b4u-final-content .website-price span{color:#5A6B82;font-size:.78rem}
+#main.b4u-final-content .website-package-card>.website-illustrative{align-self:flex-start;margin-top:7px}
+#main.b4u-final-content .website-package-card ul{display:grid;gap:12px;margin:22px 0 26px;padding:18px 0 0;list-style:none;box-shadow:inset 0 1px 0 rgba(11,22,38,.08)}
+#main.b4u-final-content .website-package-card li{display:flex;align-items:flex-start;gap:10px;color:#5A6B82;font-size:.8rem;line-height:1.55}
+#main.b4u-final-content .website-package-card li svg{width:18px;height:18px;flex:0 0 18px;margin-top:1px;color:#0096C7;stroke-width:2.2}
+#main.b4u-final-content .website-package-card>.btn{width:100%;margin-top:auto;white-space:normal}
+#main.b4u-final-content .website-faq .faq-grid{grid-template-columns:.85fr 1.15fr;gap:50px;align-items:start}
+#main.b4u-final-content .website-faq .faq-aside{position:relative}
+#main.b4u-final-content .website-faq-list{display:grid;gap:14px}
+#main.b4u-final-content .website-faq-list .faq{min-width:0;margin:0;padding:0 22px;border:0;border-radius:18px;background:#FFFFFF;box-shadow:0 16px 36px -18px rgba(11,22,38,.18),0 0 0 1px rgba(11,22,38,.06);transition:box-shadow .25s ease,transform .25s ease}
+#main.b4u-final-content .website-faq-list .faq:hover{transform:translateY(-2px);box-shadow:0 20px 40px -18px rgba(11,22,38,.22),0 0 0 1px rgba(11,22,38,.07)}
+#main.b4u-final-content .website-faq-list .faq h3{margin:0}
+#main.b4u-final-content .website-faq-list .faq-q{display:flex;width:100%;min-height:72px;align-items:center;justify-content:space-between;gap:18px;padding:18px 0;border:0;border-radius:0;background:transparent;color:#26364D;font-size:1.06rem;font-weight:600;line-height:1.35;text-align:left}
+#main.b4u-final-content .website-faq-list .faq-q .icon{display:block;width:20px;height:20px;flex:0 0 20px;color:#00708F;transition:transform .25s ease}
+#main.b4u-final-content .website-faq-list .faq.open .faq-q .icon{transform:rotate(180deg)}
+#main.b4u-final-content .website-faq-list .faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease}
+#main.b4u-final-content .website-faq-list .faq.open .faq-a{grid-template-rows:1fr}
+#main.b4u-final-content .website-faq-list .faq-a>div{min-height:0;overflow:hidden}
+#main.b4u-final-content .website-faq-list .faq-a p{margin:0;padding:0 0 20px;color:#5A6B82;font-size:.88rem;line-height:1.7}
+#main.b4u-final-content .website-faq-list .faq-q:focus-visible{outline:3px solid #00708F;outline-offset:3px}
+#main.b4u-final-content .website-why{padding:100px 0}
+#main.b4u-final-content .website-why .tech-principle-layout{grid-template-columns:.85fr 1.15fr;gap:64px}
+#main.b4u-final-content .website-why .tech-principle-intro{position:relative}
+#main.b4u-final-content .website-why .tech-principle-list{gap:16px}
+#main.b4u-final-content .website-why .tech-principle-item{grid-template-columns:54px minmax(0,1fr);gap:18px;padding:24px;border-radius:20px;background:#FFFFFF;box-shadow:0 18px 40px -16px rgba(11,22,38,.17),0 0 0 1px rgba(11,22,38,.06)}
+#main.b4u-final-content .website-why .tech-principle-item .icon-box{width:54px;height:54px;border-radius:17px;background:#EEF3F9;box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 8px 20px -14px rgba(11,22,38,.2)}
+#main.b4u-final-content .website-why .tech-principle-item .icon-box svg{width:24px;height:24px}
+#main.b4u-final-content .website-why .tech-principle-item h3{margin:2px 0 8px;color:#26364D;font-size:1.06rem;font-weight:600}
+#main.b4u-final-content .website-why .tech-principle-item p{margin:0;color:#5A6B82;font-size:.8rem;line-height:1.65}
+@media(max-width:1120px){
+  #main.b4u-final-content .website-connected-grid{gap:38px}
+  #main.b4u-final-content .website-hub-card{padding:28px}
+  #main.b4u-final-content .website-package-card{padding-inline:22px}
+}
+@media(max-width:860px){
+  #main.b4u-final-content .website-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #main.b4u-final-content .website-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #main.b4u-final-content .website-connected-grid{grid-template-columns:1fr;gap:34px}
+  #main.b4u-final-content .website-connected-copy{max-width:680px}
+  #main.b4u-final-content .website-package-grid{grid-template-columns:1fr;max-width:620px;margin-inline:auto}
+  #main.b4u-final-content .website-package-card{padding:28px}
+  #main.b4u-final-content .website-package-card--featured{order:-1}
+  #main.b4u-final-content .website-why .tech-principle-layout{grid-template-columns:1fr;gap:34px}
+  #main.b4u-final-content .website-why .tech-principle-intro{position:static}
+  #main.b4u-final-content .website-faq .faq-grid{grid-template-columns:1fr;gap:34px}
+}
+@media(max-width:680px){
+  #main.b4u-final-content .website-section,#main.b4u-final-content .website-why{padding:74px 0}
+  #main.b4u-final-content .website-section .section-head{margin-bottom:34px}
+  #main.b4u-final-content .website-feature-grid,#main.b4u-final-content .website-process-grid,#main.b4u-final-content .website-stat-grid{grid-template-columns:1fr}
+  #main.b4u-final-content .website-feature-card{padding:24px}
+  #main.b4u-final-content .website-process .tech-process-card{padding:24px}
+  #main.b4u-final-content .website-hub-card{padding:22px}
+  #main.b4u-final-content .website-ecosystem{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"whatsapp seo" "hub hub" "social marketing" "crm crm";gap:14px 10px;min-height:0}
+  #main.b4u-final-content .website-chip{width:100%;padding:9px 10px;font-size:.72rem}
+  #main.b4u-final-content .website-chip--hub{width:auto}
+  #main.b4u-final-content .website-stat-card{min-height:170px}
+  #main.b4u-final-content .website-package-grid{gap:16px}
+  #main.b4u-final-content .website-package-card{padding:25px 22px}
+  #main.b4u-final-content .website-faq .faq-grid{gap:28px}
+  #main.b4u-final-content .website-faq-list .faq{padding-inline:18px}
+  #main.b4u-final-content .website-faq-list .faq-q{min-height:68px;font-size:1rem}
+  #main.b4u-final-content .website-why .tech-principle-item{grid-template-columns:48px minmax(0,1fr);gap:14px;padding:20px}
+  #main.b4u-final-content .website-why .tech-principle-item .icon-box{width:48px;height:48px;border-radius:15px}
+}
+@media(prefers-reduced-motion:reduce){
+  #main.b4u-final-content .website-feature-card,#main.b4u-final-content .website-faq-list .faq,#main.b4u-final-content .website-faq-list .faq-a{transition:none}
+}
+#main.b4u-final-content .website-section .eyebrow,#main.b4u-final-content .website-why .eyebrow{color:#00708F}
+#main.b4u-final-content .website-faq .faq-aside .eyebrow::before{width:8px;height:8px;border-radius:50%;background:#00708F;box-shadow:none}
+@media(max-width:1120px){
+  #main.b4u-final-content .website-feature-grid,#main.b4u-final-content .website-stat-grid,#main.b4u-final-content .website-package-grid{gap:14px}
+  #main.b4u-final-content .website-process-grid{gap:12px}
+}

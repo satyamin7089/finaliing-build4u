@@ -91,16 +91,177 @@ get_header();
       </div>
     </div>
   </section>
-<section class="tech-principles" aria-labelledby="principles-title">
-    <div class="container tech-principle-layout" data-sticky-pair>
-      <div class="tech-principle-intro reveal"><span class="eyebrow">Our technology approach</span><h2 class="section-title" id="principles-title">Built to be fast, secure and easy to maintain.</h2><p class="section-copy">Technology should support the business — not create dependency. We favour official platforms, clear architecture and practical integrations that your team can understand.</p><a class="btn btn-secondary" href="#contact" style="margin-top:26px">Discuss Your Requirements <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></div>
-      <div class="tech-principle-list">
-        <article class="tech-principle-item reveal"><span class="icon-box"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span><div><h3>Mobile-first and performance-led</h3><p>Fast pages, responsive layouts and clean structure for customers on phones and the systems that support them.</p></div></article>
-        <article class="tech-principle-item reveal" style="--delay:60ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div><h3>Secure and consent-aware</h3><p>Data collected only with consent, with enquiry details used to respond to the request and third-party platforms operated by their providers.</p></div></article>
-        <article class="tech-principle-item reveal" style="--delay:120ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-layers"/></svg></span><div><h3>Integration-ready</h3><p>Forms, WhatsApp, email and CRM workflows can be connected where in scope to reduce manual copying and improve follow-up.</p></div></article>
-        <article class="tech-principle-item reveal" style="--delay:180ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div><h3>Measured in plain language</h3><p>Agreed milestones and reporting that connects activity to enquiries, sales and retention — not just visits and impressions.</p></div></article>
+
+<section class="tech-principles website-why" id="why-website4u" aria-labelledby="why-website4u-title">
+  <div class="container tech-principle-layout" data-sticky-pair>
+    <div class="tech-principle-intro is-sticky reveal">
+      <span class="eyebrow">Our technology approach</span>
+      <h2 class="section-title" id="why-website4u-title">Why Website4U</h2>
+      <p class="section-copy">A useful website should feel quick, trustworthy and easy to manage. We build around the needs of your customers and your team.</p>
+      <a class="btn btn-secondary" href="#contact" style="margin-top:26px">Discuss Your Requirements <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </div>
+    <div class="tech-principle-list">
+      <article class="tech-principle-item reveal"><span class="icon-box"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span><div><h3>Performance-first</h3><p>Fast pages, responsive layouts and clean structure for customers on phones and the systems that support them.</p></div></article>
+      <article class="tech-principle-item reveal" style="--delay:60ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div><h3>Secure and consent-aware</h3><p>Collect information with care and make it clear how enquiry details are used to respond to a request.</p></div></article>
+      <article class="tech-principle-item reveal" style="--delay:120ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-layers"/></svg></span><div><h3>Integration-ready</h3><p>Connect forms, WhatsApp, email and CRM workflows where they fit the agreed project scope.</p></div></article>
+      <article class="tech-principle-item reveal" style="--delay:180ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div><h3>Measured in plain language</h3><p>Agree milestones and reporting that make progress understandable, without relying on vanity metrics.</p></div></article>
+    </div>
+  </div>
+</section>
+<section class="website-section website-inside" id="whats-inside" aria-labelledby="whats-inside-title">
+  <div class="container">
+    <header class="section-head section-head--center">
+      <span class="eyebrow eyebrow--center reveal">The essentials, thoughtfully connected</span>
+      <h2 class="section-title reveal" id="whats-inside-title" style="--delay:60ms">What You Get</h2>
+      <p class="section-copy reveal" style="--delay:120ms">A clear, customer-friendly website with the practical foundations your business needs to grow online.</p>
+    </header>
+    <div class="website-feature-grid">
+      <article class="website-feature-card reveal"><span class="icon-box"><svg aria-hidden="true"><use href="#i-cursor"/></svg></span><h3>Mobile-first design</h3><p>Easy-to-use pages on every screen.</p></article>
+      <article class="website-feature-card reveal" style="--delay:60ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span><h3>Speed-ready build</h3><p>A lean foundation for Core Web Vitals.</p></article>
+      <article class="website-feature-card reveal" style="--delay:120ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-seo"/></svg></span><h3>SEO-ready structure</h3><p>Clear page structure for search.</p></article>
+      <article class="website-feature-card reveal" style="--delay:180ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-target"/></svg></span><h3>Enquiry forms and CTAs</h3><p>Helpful next steps for new customers.</p></article>
+      <article class="website-feature-card reveal" style="--delay:240ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><h3>Analytics setup</h3><p>Understand visits and key actions.</p></article>
+      <article class="website-feature-card reveal" style="--delay:300ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><h3>WhatsApp and CRM hand-off</h3><p>Route enquiries into your workflow.</p></article>
+    </div>
+  </div>
+</section>
+<section class="website-section website-process" id="process" aria-labelledby="process-title">
+  <div class="container">
+    <header class="section-head section-head--center">
+      <span class="eyebrow eyebrow--center reveal">A simple, collaborative path</span>
+      <h2 class="section-title reveal" id="process-title" style="--delay:60ms">How We Build It</h2>
+      <p class="section-copy reveal" style="--delay:120ms">You know your business. We bring a clear process to turn your priorities into a useful website.</p>
+    </header>
+    <div class="website-process-grid">
+      <article class="tech-process-card reveal"><span aria-hidden="true">01</span><h3>Discover</h3><p>Set goals, audiences and the right scope together.</p></article>
+      <article class="tech-process-card reveal" style="--delay:60ms"><span aria-hidden="true">02</span><h3>Design</h3><p>Shape a clear experience around your customers.</p></article>
+      <article class="tech-process-card reveal" style="--delay:120ms"><span aria-hidden="true">03</span><h3>Build</h3><p>Create, review and refine the agreed pages.</p></article>
+      <article class="tech-process-card reveal" style="--delay:180ms"><span aria-hidden="true">04</span><h3>Launch and learn</h3><p>Go live, check the details and plan what comes next.</p></article>
+    </div>
+  </div>
+</section>
+<section class="website-section website-connected" id="connected" aria-labelledby="connected-title">
+  <div class="container website-connected-grid">
+    <div class="website-connected-copy reveal">
+      <span class="eyebrow">One helpful digital home</span>
+      <h2 class="section-title" id="connected-title">Connected Ecosystem</h2>
+      <p class="section-copy">Your website can bring the right tools together—from search discovery to conversations and follow-up—so customers have a clearer journey.</p>
+      <a class="btn btn-secondary" href="#contact" style="margin-top:26px">Explore What Fits <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </div>
+    <div class="website-hub-card reveal" style="--delay:60ms" aria-label="Illustration of services connected through your website">
+      <div class="website-ecosystem">
+        <span class="website-chip"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp4U</span>
+        <span class="website-chip"><svg aria-hidden="true"><use href="#i-seo"/></svg>SEO4U</span>
+        <span class="website-chip website-chip--hub">YOUR WEBSITE</span>
+        <span class="website-chip"><svg aria-hidden="true"><use href="#i-social"/></svg>SMO4U</span>
+        <span class="website-chip"><svg aria-hidden="true"><use href="#i-email"/></svg>Marketing4U</span>
+        <span class="website-chip"><svg aria-hidden="true"><use href="#i-chart"/></svg>CRM</span>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+<section class="website-section website-outcomes" id="outcomes" aria-labelledby="outcomes-title">
+  <div class="container">
+    <header class="section-head section-head--center">
+      <span class="eyebrow eyebrow--center reveal">Built around meaningful progress</span>
+      <h2 class="section-title reveal" id="outcomes-title" style="--delay:60ms">Results That Matter</h2>
+      <p class="section-copy reveal" style="--delay:120ms">A good foundation makes it easier to improve the experience and understand what is working.</p>
+    </header>
+    <div class="website-stat-grid">
+      <article class="website-stat-card reveal"><strong>2.5s</strong><span class="website-stat-label">Example load-time goal</span><span class="website-illustrative">Illustrative</span></article>
+      <article class="website-stat-card reveal" style="--delay:60ms"><strong>+25%</strong><span class="website-stat-label">Example enquiry uplift</span><span class="website-illustrative">Illustrative</span></article>
+      <article class="website-stat-card reveal" style="--delay:120ms"><strong>90+</strong><span class="website-stat-label">Example mobile score</span><span class="website-illustrative">Illustrative</span></article>
+    </div>
+    <p class="website-stat-note reveal" style="--delay:180ms">Sample figures only; actual results depend on the site, audience and measurement conditions.</p>
+  </div>
+</section>
+<section class="website-section website-packages" id="packages" aria-labelledby="packages-title">
+  <div class="container">
+    <header class="section-head section-head--center">
+      <span class="eyebrow eyebrow--center reveal">A starting point for every stage</span>
+      <h2 class="section-title reveal" id="packages-title" style="--delay:60ms">Website4U Packages</h2>
+      <p class="section-copy reveal" style="--delay:120ms">Choose a starting scope. We will confirm the details and final quote before work begins.</p>
+    </header>
+    <div class="website-package-grid">
+      <article class="website-package-card reveal">
+        <h3>Launch</h3><p class="website-package-fit">For a focused first website.</p>
+        <div class="website-price"><strong>₹18,000</strong><span>/project</span></div><span class="website-illustrative">Illustrative</span>
+        <ul><li><svg aria-hidden="true"><use href="#i-check"/></svg>Core business pages</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Mobile-first design</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Enquiry form and launch checks</li></ul>
+        <a class="btn btn-secondary" href="#contact">Discuss Launch <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+      <article class="website-package-card website-package-card--featured reveal" style="--delay:60ms">
+        <span class="website-package-tag">Popular starting point</span><h3>Grow</h3><p class="website-package-fit">For teams ready to build momentum.</p>
+        <div class="website-price"><strong>₹35,000</strong><span>/project</span></div><span class="website-illustrative">Illustrative</span>
+        <ul><li><svg aria-hidden="true"><use href="#i-check"/></svg>Expanded page set</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>SEO-ready structure</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Analytics and lead hand-off</li></ul>
+        <a class="btn btn-primary" href="#contact">Discuss Grow <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+      <article class="website-package-card reveal" style="--delay:120ms">
+        <h3>Connect</h3><p class="website-package-fit">For more involved workflows.</p>
+        <div class="website-price"><strong>₹65,000</strong><span>/project</span></div><span class="website-illustrative">Illustrative</span>
+        <ul><li><svg aria-hidden="true"><use href="#i-check"/></svg>Tailored page experience</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Forms and CRM connections</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Launch guidance and handover</li></ul>
+        <a class="btn btn-secondary" href="#contact">Discuss Connect <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+    </div>
+    <p class="website-package-note reveal" style="--delay:180ms">Illustrative starting prices only. Final pricing depends on requirements, content and integrations.</p>
+  </div>
+</section>
+<section class="website-section website-faq" id="faq" aria-labelledby="faq-title">
+  <div class="container faq-grid">
+    <aside class="faq-aside reveal">
+      <span class="eyebrow">Good to know</span>
+      <h2 class="section-title" id="faq-title">Website4U FAQ</h2>
+      <p class="section-copy">A few answers to help you plan your next step. If you have a different question, we are happy to talk it through.</p>
+      <a class="btn btn-secondary" href="#contact" style="margin-top:26px">Talk to Our Team <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </aside>
+    <div class="website-faq-list">
+      <article class="faq open">
+        <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="website-faq-answer-1"><span>How long does a website take?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
+        <div class="faq-a" id="website-faq-answer-1" aria-hidden="false"><div><p>Timing depends on the scope and how quickly content and feedback are ready. We agree a practical schedule before the build starts.</p></div></div>
+      </article>
+      <article class="faq">
+        <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-2"><span>What is included in a package?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
+        <div class="faq-a" id="website-faq-answer-2" aria-hidden="true" inert><div><p>Each package has a clear scope for design, pages, setup and launch support. We confirm exactly what is included in your proposal.</p></div></div>
+      </article>
+      <article class="faq">
+        <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-3"><span>Do you help with content and pages?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
+        <div class="faq-a" id="website-faq-answer-3" aria-hidden="true" inert><div><p>We can help organise your page plan and refine supplied copy. Writing, photography and additional pages can be scoped when needed.</p></div></div>
+      </article>
+      <article class="faq">
+        <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-4"><span>How many revisions are included?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
+        <div class="faq-a" id="website-faq-answer-4" aria-hidden="true" inert><div><p>Review rounds are agreed in your project scope, with clear checkpoints so feedback stays focused and useful.</p></div></div>
+      </article>
+      <article class="faq">
+        <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-5"><span>What support is available after launch?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
+        <div class="faq-a" id="website-faq-answer-5" aria-hidden="true" inert><div><p>We provide a handover and can discuss ongoing care, updates or new improvements separately to suit your team.</p></div></div>
+      </article>
+      <article class="faq">
+        <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-6"><span>How does pricing work?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3>
+        <div class="faq-a" id="website-faq-answer-6" aria-hidden="true" inert><div><p>Pricing follows the agreed pages, features and integrations. The package figures above are illustrative; your quote is confirmed before work begins.</p></div></div>
+      </article>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var section = document.getElementById('faq');
+      if (!section) return;
+      section.addEventListener('click', function (event) {
+        var button = event.target.closest('.faq-q');
+        if (!button || !section.contains(button)) return;
+        event.stopPropagation();
+        var item = button.closest('.faq');
+        var open = !item.classList.contains('open');
+        section.querySelectorAll('.faq').forEach(function (faq) {
+          var trigger = faq.querySelector('.faq-q');
+          var answer = faq.querySelector('.faq-a');
+          var active = faq === item && open;
+          faq.classList.toggle('open', active);
+          trigger.setAttribute('aria-expanded', String(active));
+          answer.setAttribute('aria-hidden', String(!active));
+          answer.inert = !active;
+        });
+      }, true);
+    }());
+  </script>
+</section>
 </main>
 <?php get_footer(); ?>
