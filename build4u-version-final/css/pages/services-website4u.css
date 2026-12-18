@@ -767,3 +767,42 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
 @media(prefers-reduced-motion:reduce){
   #main.b4u-final-content .website-feature-card,#main.b4u-final-content .website-faq-list .faq,#main.b4u-final-content .website-faq-list .faq-a{transition:none}
 }
+
+/* Process + ecosystem reference treatment: soft glass surfaces and clear flow. */
+#main.b4u-final-content .website-process{background:linear-gradient(180deg,#F4F7FB,#EEF3F9)}
+#main.b4u-final-content .website-process-grid{gap:18px}
+#main.b4u-final-content .website-process-card{position:relative;display:grid;grid-template-columns:62px minmax(0,1fr);align-items:center;gap:0 17px;min-height:176px;padding:29px 20px 20px;border-radius:21px;background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(255,255,255,.78));box-shadow:0 18px 34px -22px rgba(11,22,38,.26),0 0 0 1px rgba(11,22,38,.055);overflow:visible}
+#main.b4u-final-content .website-process-card::before{content:"";position:absolute;right:0;bottom:0;width:76px;height:76px;border-radius:100% 0 21px 0;background:radial-gradient(circle at 100% 100%,rgba(0,210,255,.2),rgba(0,150,199,.045) 58%,transparent 60%);pointer-events:none}
+#main.b4u-final-content .website-step{position:absolute;top:0;left:14px;z-index:2;width:39px;height:39px;transform:translateY(-30%);border-radius:50%;background:linear-gradient(145deg,#00D2FF,#0096C7);box-shadow:0 8px 18px -10px rgba(0,112,143,.55);font-size:.72rem}
+#main.b4u-final-content .website-process-card .website-process-icon{grid-column:1;grid-row:1;width:62px;height:62px;margin:0;border-radius:18px;background:linear-gradient(145deg,#EEF3F9,#EEF3F9);color:#0096C7;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 9px 22px -15px rgba(0,112,143,.35)}
+#main.b4u-final-content .website-process-card .website-process-icon svg{width:29px;height:29px}
+#main.b4u-final-content .website-process-copy{position:relative;z-index:1;grid-column:2;grid-row:1}
+#main.b4u-final-content .website-process-card h3{margin:0 0 6px;font-size:1.04rem}
+#main.b4u-final-content .website-process-card p{max-width:220px;font-size:.76rem;line-height:1.55}
+#main.b4u-final-content .website-process-card small{margin-top:17px;font-size:.57rem;letter-spacing:.045em}
+#main.b4u-final-content .website-process-card:not(:last-child)::after{content:"";position:absolute;top:50%;right:-18px;z-index:3;width:24px;height:24px;transform:translate(50%,-50%);background:#F4F7FB;clip-path:polygon(0 42%,58% 42%,58% 20%,100% 50%,58% 80%,58% 58%,0 58%)}
+#main.b4u-final-content .website-connected{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 92% 5%,rgba(0,210,255,.1),transparent 30%),linear-gradient(180deg,#FFFFFF,#F4F7FB)}
+#main.b4u-final-content .website-connected::before{content:"";position:absolute;top:-120px;right:-80px;z-index:-1;width:340px;height:340px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,150,199,.08),0 0 0 36px rgba(0,210,255,.035),0 0 0 72px rgba(0,150,199,.025);pointer-events:none}
+#main.b4u-final-content .website-hub-card{position:relative;overflow:hidden;padding:26px;border-radius:22px;background:rgba(255,255,255,.88);box-shadow:0 22px 48px -26px rgba(11,22,38,.3),0 0 0 1px rgba(11,22,38,.055)}
+#main.b4u-final-content .website-hub-card::after{content:"";position:absolute;right:-48px;bottom:-74px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,rgba(0,210,255,.12),rgba(0,150,199,.035) 58%,transparent 60%);pointer-events:none}
+#main.b4u-final-content .website-hub-top,#main.b4u-final-content .website-ecosystem,#main.b4u-final-content .website-hub-foot{position:relative;z-index:1}
+#main.b4u-final-content .website-ecosystem{grid-template-areas:"seo social" "hub hub" "marketing whatsapp" "crm crm";gap:11px;padding:21px 2px 16px}
+#main.b4u-final-content .website-chip{min-height:60px;border-radius:15px;background:linear-gradient(145deg,#F4F7FB,#EEF3F9);box-shadow:0 9px 20px -16px rgba(11,22,38,.3),0 0 0 1px rgba(11,22,38,.04)}
+#main.b4u-final-content .website-chip--hub{min-height:70px;border-radius:18px;background:linear-gradient(110deg,#0096C7,#00D2FF,#00708F);box-shadow:0 14px 26px -16px rgba(0,112,143,.55)}
+#main.b4u-final-content .website-hub-foot{padding-top:12px;box-shadow:inset 0 1px 0 rgba(11,22,38,.06)}
+@media(max-width:1120px){
+  #main.b4u-final-content .website-process-card:not(:last-child)::after{display:none}
+}
+@media(max-width:860px){
+  #main.b4u-final-content .website-process-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+  #main.b4u-final-content .website-process-card{min-height:155px}
+}
+@media(max-width:680px){
+  #main.b4u-final-content .website-process-grid{grid-template-columns:1fr;gap:14px}
+  #main.b4u-final-content .website-process-card{min-height:136px;grid-template-columns:54px minmax(0,1fr);gap:0 14px;padding:23px 17px 17px}
+  #main.b4u-final-content .website-process-card .website-process-icon{width:54px;height:54px;border-radius:16px}
+  #main.b4u-final-content .website-process-card .website-process-icon svg{width:25px;height:25px}
+  #main.b4u-final-content .website-process-card:not(:last-child)::after{display:none}
+  #main.b4u-final-content .website-hub-card{padding:19px}
+  #main.b4u-final-content .website-ecosystem{gap:8px}
+}

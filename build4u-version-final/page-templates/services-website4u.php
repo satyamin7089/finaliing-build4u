@@ -116,10 +116,10 @@ get_header();
       <p class="section-copy">You know what is happening, what we need from you and what each stage is meant to produce.</p>
     </header>
     <div class="website-process-grid">
-      <article class="website-process-card reveal"><span class="website-step">01</span><div><h3>Discover</h3><p>Align on audience, goals, pages and integrations.</p><small>YOU GET · agreed scope</small></div></article>
-      <article class="website-process-card reveal" style="--delay:60ms"><span class="website-step">02</span><div><h3>Design</h3><p>Set the content hierarchy and visual direction.</p><small>YOU GET · reviewed page plans</small></div></article>
-      <article class="website-process-card reveal" style="--delay:120ms"><span class="website-step">03</span><div><h3>Build</h3><p>Develop the pages, forms and agreed connections.</p><small>YOU GET · review-ready site</small></div></article>
-      <article class="website-process-card reveal" style="--delay:180ms"><span class="website-step">04</span><div><h3>Launch</h3><p>Check the details, go live and hand over clearly.</p><small>YOU GET · launch checklist</small></div></article>
+      <article class="website-process-card reveal"><span class="website-step">01</span><span class="icon-box website-process-icon"><svg aria-hidden="true"><use href="#i-target"/></svg></span><div class="website-process-copy"><h3>Discover</h3><p>Align on audience, goals, pages and integrations.</p><small>YOU GET · agreed scope</small></div></article>
+      <article class="website-process-card reveal" style="--delay:60ms"><span class="website-step">02</span><span class="icon-box website-process-icon"><svg aria-hidden="true"><use href="#i-spark"/></svg></span><div class="website-process-copy"><h3>Design</h3><p>Set the content hierarchy and visual direction.</p><small>YOU GET · reviewed page plans</small></div></article>
+      <article class="website-process-card reveal" style="--delay:120ms"><span class="website-step">03</span><span class="icon-box website-process-icon"><svg aria-hidden="true"><use href="#i-code"/></svg></span><div class="website-process-copy"><h3>Build</h3><p>Develop the pages, forms and agreed connections.</p><small>YOU GET · review-ready site</small></div></article>
+      <article class="website-process-card reveal" style="--delay:180ms"><span class="website-step">04</span><span class="icon-box website-process-icon"><svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span><div class="website-process-copy"><h3>Launch</h3><p>Check the details, go live and hand over clearly.</p><small>YOU GET · launch checklist</small></div></article>
     </div>
   </div>
 </section>
