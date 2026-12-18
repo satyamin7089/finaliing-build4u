@@ -871,3 +871,16 @@ body.admin-bar #main.b4u-final-content{--b4u-wp-admin-offset:32px}
   #main.b4u-final-content .website-package-card>.btn{font-size:14px}
 }
 #main.b4u-final-content .website-title-accent{color:#0096C7}
+
+/* Keep every new-section card label and copy within the requested 14–18px range. */
+#main.b4u-final-content .website-feature-card h3,#main.b4u-final-content .website-process-card h3,#main.b4u-final-content .website-outcome-card h3,#main.b4u-final-content .website-package-card h3,#main.b4u-final-content .website-why .tech-principle-item h3{font-size:18px}
+#main.b4u-final-content .website-feature-card p,#main.b4u-final-content .website-process-card p,#main.b4u-final-content .website-outcome-card p,#main.b4u-final-content .website-package-fit,#main.b4u-final-content .website-package-card li,#main.b4u-final-content .website-why .tech-principle-item p,#main.b4u-final-content .website-faq-list .faq-a p{font-size:16px!important}
+#main.b4u-final-content .website-feature-index,#main.b4u-final-content .website-process-card small,#main.b4u-final-content .website-chip small,#main.b4u-final-content .website-hub-top,#main.b4u-final-content .website-hub-status,#main.b4u-final-content .website-hub-foot,#main.b4u-final-content .website-outcome-kicker,#main.b4u-final-content .website-outcome-foot,#main.b4u-final-content .website-package-type,#main.b4u-final-content .website-package-note{font-size:14px}
+#main.b4u-final-content .website-chip b{font-size:16px}
+#main.b4u-final-content .website-package-card>.btn{font-size:16px}
+#main.b4u-final-content .website-faq-list .faq-q{font-size:18px}
+@media(max-width:680px){
+  #main.b4u-final-content .website-package-card li,#main.b4u-final-content .website-package-card>.btn{font-size:14px}
+  #main.b4u-final-content .website-faq-list .faq-q{font-size:16px}
+}
+#main.b4u-final-content .website-step{font-size:14px}
