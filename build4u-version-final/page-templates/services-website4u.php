@@ -102,46 +102,52 @@ get_header();
     <div class="website-feature-grid">
       <article class="website-feature-card reveal"><span class="icon-box"><svg aria-hidden="true"><use href="#i-cursor"/></svg></span><div><h3>Made for mobile</h3><p>Clear navigation, readable content and easy actions on smaller screens.</p></div><span class="website-feature-index">01 / EXPERIENCE</span></article>
       <article class="website-feature-card reveal" style="--delay:60ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span><div><h3>Performance-minded</h3><p>Lean page structure and image handling, with Core Web Vitals in mind.</p></div><span class="website-feature-index">02 / SPEED</span></article>
-      <article class="website-feature-card reveal" style="--delay:120ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-seo"/></svg></span><div><h3>Search-ready structure</h3><p>Logical headings, page titles and foundations for on-page SEO.</p></div><span class="website-feature-index">03 / DISCOVERY</span></article>
+      <article class="website-feature-card reveal" style="--delay:120ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-search"/></svg></span><div><h3>Search-ready structure</h3><p>Logical headings, page titles and foundations for on-page SEO.</p></div><span class="website-feature-index">03 / DISCOVERY</span></article>
       <article class="website-feature-card reveal"><span class="icon-box"><svg aria-hidden="true"><use href="#i-target"/></svg></span><div><h3>Useful enquiry paths</h3><p>Purposeful calls to action and forms that ask for what you need.</p></div><span class="website-feature-index">04 / CONVERSION</span></article>
       <article class="website-feature-card reveal" style="--delay:60ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div><h3>Measurement basics</h3><p>Analytics setup for agreed actions, subject to your consent requirements.</p></div><span class="website-feature-index">05 / INSIGHT</span></article>
-      <article class="website-feature-card reveal" style="--delay:120ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><div><h3>Lead hand-off</h3><p>Connect enquiry routes to WhatsApp, email or CRM where in scope.</p></div><span class="website-feature-index">06 / FOLLOW-UP</span></article>
+      <article class="website-feature-card reveal" style="--delay:120ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-message"/></svg></span><div><h3>Lead hand-off</h3><p>Connect enquiry routes to WhatsApp, email or CRM where in scope.</p></div><span class="website-feature-index">06 / FOLLOW-UP</span></article>
     </div>
   </div>
 </section>
 <section class="website-section website-process" id="process" aria-labelledby="process-title">
   <div class="container">
     <header class="website-heading reveal">
-      <div><span class="eyebrow">No mystery hand-offs</span><h2 class="section-title" id="process-title">A clear route from brief to launch.</h2></div>
+      <div><span class="eyebrow">NO MYSTERY HAND-OFFS</span><h2 class="section-title" id="process-title">A clear route from brief to launch.</h2></div>
       <p class="section-copy">You know what is happening, what we need from you and what each stage is meant to produce.</p>
     </header>
     <div class="website-process-grid">
-      <article class="website-process-card reveal"><span class="website-step">01</span><span class="icon-box website-process-icon"><svg aria-hidden="true"><use href="#i-target"/></svg></span><div class="website-process-copy"><h3>Discover</h3><p>Align on audience, goals, pages and integrations.</p><small>YOU GET · agreed scope</small></div></article>
-      <article class="website-process-card reveal" style="--delay:60ms"><span class="website-step">02</span><span class="icon-box website-process-icon"><svg aria-hidden="true"><use href="#i-spark"/></svg></span><div class="website-process-copy"><h3>Design</h3><p>Set the content hierarchy and visual direction.</p><small>YOU GET · reviewed page plans</small></div></article>
+      <article class="website-process-card reveal"><span class="website-step">01</span><span class="icon-box website-process-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M8.2 14.5a6 6 0 1 1 7.6 0c-.8.6-1.3 1.5-1.3 2.5h-5c0-1-.5-1.9-1.3-2.5Z"/></svg></span><div class="website-process-copy"><h3>Discover</h3><p>Align on audience, goals, pages and integrations.</p><small>YOU GET · agreed scope</small></div></article>
+      <article class="website-process-card reveal" style="--delay:60ms"><span class="website-step">02</span><span class="icon-box website-process-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4Z"/><path d="M4 4h7M4 8h5"/></svg></span><div class="website-process-copy"><h3>Design</h3><p>Set the content hierarchy and visual direction.</p><small>YOU GET · reviewed page plans</small></div></article>
       <article class="website-process-card reveal" style="--delay:120ms"><span class="website-step">03</span><span class="icon-box website-process-icon"><svg aria-hidden="true"><use href="#i-code"/></svg></span><div class="website-process-copy"><h3>Build</h3><p>Develop the pages, forms and agreed connections.</p><small>YOU GET · review-ready site</small></div></article>
-      <article class="website-process-card reveal" style="--delay:180ms"><span class="website-step">04</span><span class="icon-box website-process-icon"><svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span><div class="website-process-copy"><h3>Launch</h3><p>Check the details, go live and hand over clearly.</p><small>YOU GET · launch checklist</small></div></article>
+      <article class="website-process-card reveal" style="--delay:180ms"><span class="website-step">04</span><span class="icon-box website-process-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 4.5-2 4.5s3.2-.5 4.5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.4.4Z"/><path d="m12 15-3-3a22 22 0 0 1 2-4c2.5-2.8 6.5-5 10-5 0 3.5-2.2 7.5-5 10a22 22 0 0 1-4 2Z"/><path d="M9 12H4s.5-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.5 4-2c1.1-1.6 0-5 0-5"/></svg></span><div class="website-process-copy"><h3>Launch</h3><p>Check the details, go live and hand over clearly.</p><small>YOU GET · launch checklist</small></div></article>
     </div>
   </div>
 </section>
 <section class="website-section website-connected" id="connected" aria-labelledby="connected-title">
   <div class="container website-connected-grid">
     <div class="website-connected-copy reveal">
-      <span class="eyebrow">One joined-up journey</span>
-      <h2 class="section-title" id="connected-title">Your website is the hub—not another island.</h2>
+      <span class="eyebrow">ONE JOINED-UP JOURNEY</span>
+      <h2 class="section-title" id="connected-title">Your website is the hub<br><span class="text-gradient">—not another island.</span></h2>
       <p class="section-copy">Give customers a clear route from discovery to enquiry, then send that enquiry to the tools your team already uses. Connections are planned around your workflow and confirmed in scope.</p>
-      <a class="btn btn-secondary" href="#contact" style="margin-top:22px">Map My Workflow <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="btn btn-secondary website-journey-cta" href="#contact">Map My Workflow <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
     </div>
-    <div class="website-hub-card reveal" style="--delay:60ms" aria-label="Website connected to discovery, marketing and enquiry tools">
-      <div class="website-hub-top"><span>THE CUSTOMER JOURNEY</span><span class="website-hub-status"><i></i>Connected by design</span></div>
-      <div class="website-ecosystem">
-        <span class="website-chip"><svg aria-hidden="true"><use href="#i-seo"/></svg><span><b>SEO4U</b><small>Be discovered</small></span></span>
-        <span class="website-chip"><svg aria-hidden="true"><use href="#i-social"/></svg><span><b>SMO4U</b><small>Build interest</small></span></span>
-        <span class="website-chip website-chip--hub"><svg aria-hidden="true"><use href="#i-web"/></svg><span><b>YOUR WEBSITE</b><small>Explain · guide · convert</small></span></span>
-        <span class="website-chip"><svg aria-hidden="true"><use href="#i-email"/></svg><span><b>Marketing4U</b><small>Stay in touch</small></span></span>
-        <span class="website-chip"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span><b>WhatsApp4U</b><small>Start a conversation</small></span></span>
-        <span class="website-chip"><svg aria-hidden="true"><use href="#i-chart"/></svg><span><b>CRM</b><small>Keep leads organised</small></span></span>
+    <div class="website-journey-dashboard reveal" style="--delay:60ms" role="group" aria-label="Customer journey dashboard showing discovery, website, communication, CRM and reporting">
+      <div class="journey-windowbar">
+        <span class="journey-window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="journey-connected-status"><i aria-hidden="true"></i>Connected by design</span>
       </div>
-      <p class="website-hub-foot">The right connections depend on your tools, permissions and project scope.</p>
+      <div class="journey-dashboard-title">The Customer Journey</div>
+      <div class="journey-discovery-grid">
+        <div class="journey-tool-card"><span class="journey-tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.3"/><path d="M3.8 19a5.2 5.2 0 0 1 10.4 0M15.5 15.5a3.5 3.5 0 1 0 7 0 3.5 3.5 0 0 0-7 0ZM21 18l2 2"/></svg></span><span class="journey-tool-copy"><strong>SEO/DU</strong><small>Find &amp; Discover</small></span><svg class="journey-tool-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></div>
+        <div class="journey-tool-card"><span class="journey-tool-icon"><svg aria-hidden="true"><use href="#i-social"/></svg></span><span class="journey-tool-copy"><strong>SMO/BU</strong><small>Build Interest</small></span><svg class="journey-tool-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></div>
+      </div>
+      <div class="journey-website-card"><svg aria-hidden="true"><use href="#i-web"/></svg><span><strong>YOUR WEBSITE</strong><small>Inform · Guide · Convert</small></span></div>
+      <div class="journey-communication-grid">
+        <div class="journey-tool-card"><span class="journey-tool-icon"><svg aria-hidden="true"><use href="#i-email"/></svg></span><span class="journey-tool-copy"><strong>Marketing/Email</strong><small>Nurture Leads</small></span><svg class="journey-tool-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></div>
+        <div class="journey-tool-card"><span class="journey-tool-icon"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span class="journey-tool-copy"><strong>WhatsApp/Call</strong><small>Support &amp; Close Deals</small></span><svg class="journey-tool-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></div>
+      </div>
+      <div class="journey-crm-card"><span class="journey-tool-icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><span class="journey-tool-copy"><strong>CRM</strong><small>Track, Manage &amp; Grow</small></span></div>
+      <div class="journey-dashboard-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/></svg><span>All your connections, planned for your goals, with complete visibility.</span></div>
     </div>
   </div>
 </section>
@@ -152,9 +158,9 @@ get_header();
       <p class="section-copy">Set practical success measures before launch—then review real data instead of relying on sample stats.</p>
     </header>
     <div class="website-outcome-grid">
-      <article class="website-outcome-card reveal"><span class="icon-box website-outcome-icon"><svg aria-hidden="true"><use href="#i-users"/></svg></span><div class="website-outcome-copy"><span class="website-outcome-kicker">01 <i></i> EXPANSION</span><h3>People find their way</h3><p>Be visible, build trust, and turn visitors into customers with a smooth journey.</p><span class="website-outcome-foot"><svg aria-hidden="true"><use href="#i-cursor"/></svg>Review · navigation and user stats <svg class="website-outcome-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></div></article>
-      <article class="website-outcome-card reveal" style="--delay:60ms"><span class="icon-box website-outcome-icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div class="website-outcome-copy"><span class="website-outcome-kicker">02 <i></i> GROWTH</span><h3>Good leads have a next step</h3><p>Check that forms work, contact forms are submitted, and leads are qualified.</p><span class="website-outcome-foot"><svg aria-hidden="true"><use href="#i-target"/></svg>Review · form and lead-off checks <svg class="website-outcome-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></div></article>
-      <article class="website-outcome-card reveal" style="--delay:120ms"><span class="icon-box website-outcome-icon"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div class="website-outcome-copy"><span class="website-outcome-kicker">03 <i></i> IMPACT</span><h3>Progress is measurable</h3><p>Track goals, monitor key metrics, and see real business impact.</p><span class="website-outcome-foot"><svg aria-hidden="true"><use href="#i-chart"/></svg>Review · goal and metric reports <svg class="website-outcome-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></div></article>
+      <article class="website-outcome-card reveal"><span class="icon-box website-outcome-icon"><svg aria-hidden="true"><use href="#i-users"/></svg></span><div class="website-outcome-copy"><span class="website-outcome-kicker">01 <i></i> EXPERIENCE</span><h3>People find their way</h3><p>Review mobile usability, key page journeys and whether visitors reach the information they need.</p><span class="website-outcome-foot"><svg aria-hidden="true"><use href="#i-cursor"/></svg>Review · navigation and page paths <svg class="website-outcome-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></div></article>
+      <article class="website-outcome-card reveal" style="--delay:60ms"><span class="icon-box website-outcome-icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div class="website-outcome-copy"><span class="website-outcome-kicker">02 <i></i> ENQUIRIES</span><h3>Good leads have a next step</h3><p>Check that forms work, contact routes are visible and enquiries reach the right inbox or workflow.</p><span class="website-outcome-foot"><svg aria-hidden="true"><use href="#i-target"/></svg>Review · form and hand-off checks <svg class="website-outcome-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></div></article>
+      <article class="website-outcome-card reveal" style="--delay:120ms"><span class="icon-box website-outcome-icon"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div class="website-outcome-copy"><span class="website-outcome-kicker">03 <i></i> VISIBILITY</span><h3>Progress is measurable</h3><p>Track agreed actions and technical basics, with consent-aware analytics where configured.</p><span class="website-outcome-foot"><svg aria-hidden="true"><use href="#i-chart"/></svg>Review · agreed events and reports <svg class="website-outcome-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></div></article>
     </div>
   </div>
 </section>
