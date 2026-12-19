@@ -93,146 +93,27 @@ get_header();
   </section>
 
 
-<section class="website-section website-inside" id="whats-inside" aria-labelledby="whats-inside-title">
-  <div class="container">
-    <header class="website-heading reveal">
-      <div><span class="eyebrow">The right foundations</span><h2 class="section-title" id="whats-inside-title">A website built to do its job.</h2></div>
-      <p class="section-copy">Not just a polished front page. Get the key pieces that help people find you, understand your offer and take the next step.</p>
-    </header>
-    <div class="website-feature-grid">
-      <article class="website-feature-card reveal"><span class="icon-box"><svg aria-hidden="true"><use href="#i-cursor"/></svg></span><div><h3>Made for mobile</h3><p>Clear navigation, readable content and easy actions on smaller screens.</p></div><span class="website-feature-index">01 / EXPERIENCE</span></article>
-      <article class="website-feature-card reveal" style="--delay:60ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span><div><h3>Performance-minded</h3><p>Lean page structure and image handling, with Core Web Vitals in mind.</p></div><span class="website-feature-index">02 / SPEED</span></article>
-      <article class="website-feature-card reveal" style="--delay:120ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-search"/></svg></span><div><h3>Search-ready structure</h3><p>Logical headings, page titles and foundations for on-page SEO.</p></div><span class="website-feature-index">03 / DISCOVERY</span></article>
-      <article class="website-feature-card reveal"><span class="icon-box"><svg aria-hidden="true"><use href="#i-target"/></svg></span><div><h3>Useful enquiry paths</h3><p>Purposeful calls to action and forms that ask for what you need.</p></div><span class="website-feature-index">04 / CONVERSION</span></article>
-      <article class="website-feature-card reveal" style="--delay:60ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div><h3>Measurement basics</h3><p>Analytics setup for agreed actions, subject to your consent requirements.</p></div><span class="website-feature-index">05 / INSIGHT</span></article>
-      <article class="website-feature-card reveal" style="--delay:120ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-message"/></svg></span><div><h3>Lead hand-off</h3><p>Connect enquiry routes to WhatsApp, email or CRM where in scope.</p></div><span class="website-feature-index">06 / FOLLOW-UP</span></article>
-    </div>
-  </div>
+<section class="w4-section w4-editorial" id="experience" aria-labelledby="w4-experience-title">
+ <div class="container w4-split">
+  <div class="w4-copy"><span class="w4-kicker">01 / DIGITAL FIRST IMPRESSIONS</span><h2 id="w4-experience-title">A first impression<br><em>that feels like you.</em></h2><p>Your website should tell your story with clarity, confidence and a little bit of magic. We shape every detail around the people you want to reach.</p><a class="w4-link" href="#contact">Shape your online presence <svg><use href="#i-arrow-up-right"/></svg></a></div>
+  <figure class="w4-image w4-image--arch"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="Bright contemporary creative studio with collaborative workspace" loading="lazy"><figcaption>Made for the next version of your business</figcaption><span class="w4-image-stamp">BUILT<br>AROUND<br>YOU</span></figure>
+ </div>
 </section>
-<section class="website-section website-process" id="process" aria-labelledby="process-title">
-  <div class="container">
-    <header class="website-heading reveal">
-      <div><span class="eyebrow">NO MYSTERY HAND-OFFS</span><h2 class="section-title" id="process-title">A clear route from brief to launch.</h2></div>
-      <p class="section-copy">You know what is happening, what we need from you and what each stage is meant to produce.</p>
-    </header>
-    <div class="website-process-grid">
-      <article class="website-process-card reveal"><span class="website-step">01</span><span class="icon-box website-process-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M8.2 14.5a6 6 0 1 1 7.6 0c-.8.6-1.3 1.5-1.3 2.5h-5c0-1-.5-1.9-1.3-2.5Z"/></svg></span><div class="website-process-copy"><h3>Discover</h3><p>Align on audience, goals, pages and integrations.</p><small>YOU GET · agreed scope</small></div></article>
-      <article class="website-process-card reveal" style="--delay:60ms"><span class="website-step">02</span><span class="icon-box website-process-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4Z"/><path d="M4 4h7M4 8h5"/></svg></span><div class="website-process-copy"><h3>Design</h3><p>Set the content hierarchy and visual direction.</p><small>YOU GET · reviewed page plans</small></div></article>
-      <article class="website-process-card reveal" style="--delay:120ms"><span class="website-step">03</span><span class="icon-box website-process-icon"><svg aria-hidden="true"><use href="#i-code"/></svg></span><div class="website-process-copy"><h3>Build</h3><p>Develop the pages, forms and agreed connections.</p><small>YOU GET · review-ready site</small></div></article>
-      <article class="website-process-card reveal" style="--delay:180ms"><span class="website-step">04</span><span class="icon-box website-process-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.3-2 4.5-2 4.5s3.2-.5 4.5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.4.4Z"/><path d="m12 15-3-3a22 22 0 0 1 2-4c2.5-2.8 6.5-5 10-5 0 3.5-2.2 7.5-5 10a22 22 0 0 1-4 2Z"/><path d="M9 12H4s.5-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.5 4-2c1.1-1.6 0-5 0-5"/></svg></span><div class="website-process-copy"><h3>Launch</h3><p>Check the details, go live and hand over clearly.</p><small>YOU GET · launch checklist</small></div></article>
-    </div>
+<section class="w4-section w4-glossary" id="digital-language" aria-labelledby="w4-glossary-title">
+ <div class="container"><div class="w4-section-head"><span class="w4-kicker">02 / NO JARGON, JUST CLARITY</span><h2 id="w4-glossary-title">Digital, made understandable.</h2></div>
+  <div class="w4-glossary-grid"><article class="w4-glossary-main"><span class="w4-glossary-index">THE BIG IDEA / 01</span><div class="w4-orbit-mark" aria-hidden="true"><span></span><i></i><b></b></div><h3>One connected ecosystem.</h3><p>Your website is the welcome mat. Your CRM, follow-up and insights are the people and systems behind the door. We make the whole journey feel joined up.</p><a class="w4-link" href="#connected">See how the pieces connect <svg><use href="#i-arrow-right"/></svg></a></article>
+   <div class="w4-glossary-stack"><article class="w4-term"><span>02 / DESIGN</span><h3>UX</h3><p>Make every next step feel obvious.</p></article><article class="w4-term"><span>03 / DISCOVERY</span><h3>SEO</h3><p>Help the right people find you.</p></article><article class="w4-term"><span>04 / FOLLOW-UP</span><h3>CRM</h3><p>Keep every conversation in view.</p></article></div>
   </div>
+ </div>
 </section>
-<section class="website-section website-connected" id="connected" aria-labelledby="connected-title">
-  <div class="container website-connected-grid">
-    <div class="website-connected-copy reveal">
-      <span class="eyebrow">ONE JOINED-UP JOURNEY</span>
-      <h2 class="section-title" id="connected-title">Your website is the hub<br><span class="text-gradient">—not another island.</span></h2>
-      <p class="section-copy">Give customers a clear route from discovery to enquiry, then send that enquiry to the tools your team already uses. Connections are planned around your workflow and confirmed in scope.</p>
-      <a class="btn btn-secondary website-journey-cta" href="#contact">Map My Workflow <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-    </div>
-    <div class="website-journey-dashboard reveal" style="--delay:60ms" role="group" aria-label="Customer journey dashboard showing discovery, website, communication, CRM and reporting">
-      <div class="journey-windowbar">
-        <span class="journey-window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span class="journey-connected-status"><i aria-hidden="true"></i>Connected by design</span>
-      </div>
-      <div class="journey-dashboard-title">The Customer Journey</div>
-      <div class="journey-discovery-grid">
-        <div class="journey-tool-card"><span class="journey-tool-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.3"/><path d="M3.8 19a5.2 5.2 0 0 1 10.4 0M15.5 15.5a3.5 3.5 0 1 0 7 0 3.5 3.5 0 0 0-7 0ZM21 18l2 2"/></svg></span><span class="journey-tool-copy"><strong>SEO/DU</strong><small>Find &amp; Discover</small></span><svg class="journey-tool-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></div>
-        <div class="journey-tool-card"><span class="journey-tool-icon"><svg aria-hidden="true"><use href="#i-social"/></svg></span><span class="journey-tool-copy"><strong>SMO/BU</strong><small>Build Interest</small></span><svg class="journey-tool-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></div>
-      </div>
-      <div class="journey-website-card"><svg aria-hidden="true"><use href="#i-web"/></svg><span><strong>YOUR WEBSITE</strong><small>Inform · Guide · Convert</small></span></div>
-      <div class="journey-communication-grid">
-        <div class="journey-tool-card"><span class="journey-tool-icon"><svg aria-hidden="true"><use href="#i-email"/></svg></span><span class="journey-tool-copy"><strong>Marketing/Email</strong><small>Nurture Leads</small></span><svg class="journey-tool-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></div>
-        <div class="journey-tool-card"><span class="journey-tool-icon"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span class="journey-tool-copy"><strong>WhatsApp/Call</strong><small>Support &amp; Close Deals</small></span><svg class="journey-tool-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></div>
-      </div>
-      <div class="journey-crm-card"><span class="journey-tool-icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><span class="journey-tool-copy"><strong>CRM</strong><small>Track, Manage &amp; Grow</small></span></div>
-      <div class="journey-dashboard-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/></svg><span>All your connections, planned for your goals, with complete visibility.</span></div>
-    </div>
-  </div>
-</section>
-<section class="website-section website-outcomes" id="outcomes" aria-labelledby="outcomes-title">
-  <div class="container">
-    <header class="website-heading reveal">
-      <div><span class="eyebrow">Useful outcomes, clearly defined</span><h2 class="section-title" id="outcomes-title">Know what <span class="website-title-accent">“working”</span> means.</h2></div>
-      <p class="section-copy">Set practical success measures before launch—then review real data instead of relying on sample stats.</p>
-    </header>
-    <div class="website-outcome-grid">
-      <article class="website-outcome-card reveal"><span class="icon-box website-outcome-icon"><svg aria-hidden="true"><use href="#i-users"/></svg></span><div class="website-outcome-copy"><span class="website-outcome-kicker">01 <i></i> EXPERIENCE</span><h3>People find their way</h3><p>Review mobile usability, key page journeys and whether visitors reach the information they need.</p><span class="website-outcome-foot"><svg aria-hidden="true"><use href="#i-cursor"/></svg>Review · navigation and page paths <svg class="website-outcome-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></div></article>
-      <article class="website-outcome-card reveal" style="--delay:60ms"><span class="icon-box website-outcome-icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div class="website-outcome-copy"><span class="website-outcome-kicker">02 <i></i> ENQUIRIES</span><h3>Good leads have a next step</h3><p>Check that forms work, contact routes are visible and enquiries reach the right inbox or workflow.</p><span class="website-outcome-foot"><svg aria-hidden="true"><use href="#i-target"/></svg>Review · form and hand-off checks <svg class="website-outcome-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></div></article>
-      <article class="website-outcome-card reveal" style="--delay:120ms"><span class="icon-box website-outcome-icon"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div class="website-outcome-copy"><span class="website-outcome-kicker">03 <i></i> VISIBILITY</span><h3>Progress is measurable</h3><p>Track agreed actions and technical basics, with consent-aware analytics where configured.</p><span class="website-outcome-foot"><svg aria-hidden="true"><use href="#i-chart"/></svg>Review · agreed events and reports <svg class="website-outcome-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></div></article>
-    </div>
-  </div>
-</section>
-<section class="website-section website-packages" id="packages" aria-labelledby="packages-title">
-  <div class="container">
-    <header class="website-heading reveal">
-      <div><span class="eyebrow">Start with the scope you need</span><h2 class="section-title" id="packages-title">A good fit beats a <span class="website-title-accent">fixed bundle.</span></h2></div>
-      <p class="section-copy">Use these as conversation starters. Your proposal sets the deliverables, integrations, timeline and final fee.</p>
-    </header>
-    <div class="website-package-grid">
-      <article class="website-package-card reveal"><div class="website-package-intro"><span class="icon-box website-package-icon"><svg aria-hidden="true"><use href="#i-web"/></svg></span><div><span class="website-package-type">LEAN FOUNDATION</span><h3>Essential</h3><p class="website-package-fit">For a focused offer or a first professional web presence.</p></div></div><ul><li><svg aria-hidden="true"><use href="#i-check"/></svg>Core pages and clear contact route</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Responsive design and on-page basics</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Launch checks and handover</li></ul><a class="btn btn-secondary" href="#contact">Scope Essential <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></article>
-      <article class="website-package-card website-package-card--featured reveal" style="--delay:60ms"><div class="website-package-intro"><span class="icon-box website-package-icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div><span class="website-package-type">GROWTH-READY</span><h3>Growth</h3><p class="website-package-fit">For businesses with multiple services or audiences to explain.</p></div></div><ul><li><svg aria-hidden="true"><use href="#i-check"/></svg>Expanded page and content structure</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Enquiry journeys and analytics plan</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>SEO-ready foundations and review</li></ul><a class="btn btn-primary" href="#contact">Scope Growth <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></article>
-      <article class="website-package-card reveal" style="--delay:120ms"><div class="website-package-intro"><span class="icon-box website-package-icon"><svg aria-hidden="true"><use href="#i-layers"/></svg></span><div><span class="website-package-type">WORKFLOW-LED</span><h3>Connected</h3><p class="website-package-fit">For teams that need forms and follow-up to fit existing tools.</p></div></div><ul><li><svg aria-hidden="true"><use href="#i-check"/></svg>Tailored journeys and page requirements</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Integration discovery and agreed setup</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Handover for your team and workflow</li></ul><a class="btn btn-secondary" href="#contact">Scope Connected <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></article>
-    </div>
-    <p class="website-package-note">We confirm what is included and what depends on third-party tools before work begins.</p>
-  </div>
-</section>
-<section class="tech-principles website-why" id="why-website4u" aria-labelledby="why-website4u-title">
-  <div class="container tech-principle-layout" data-sticky-pair>
-    <div class="tech-principle-intro is-sticky reveal">
-      <span class="eyebrow">Built for real teams</span>
-      <h2 class="section-title" id="why-website4u-title">Good technology should make work simpler.</h2>
-      <p class="section-copy">The choices behind the page matter too. We keep the build practical, understandable and aligned with the way you serve customers.</p>
-      <a class="btn btn-secondary" href="#contact" style="margin-top:22px">Talk Through Your Needs <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-    </div>
-    <div class="tech-principle-list">
-      <article class="tech-principle-item reveal"><span class="icon-box"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span><div><h3>Performance-first</h3><p>Lean structure and mobile-aware decisions help keep important pages responsive.</p></div></article>
-      <article class="tech-principle-item reveal" style="--delay:60ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div><h3>Clear about data</h3><p>Enquiry forms collect what is needed, with consent and privacy requirements considered in the setup.</p></div></article>
-      <article class="tech-principle-item reveal" style="--delay:120ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-layers"/></svg></span><div><h3>Designed to connect</h3><p>Plan the hand-off to email, WhatsApp or CRM before choosing how to implement it.</p></div></article>
-      <article class="tech-principle-item reveal" style="--delay:180ms"><span class="icon-box"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div><h3>Progress you can explain</h3><p>Agree what to review and report in plain language, based on your goals.</p></div></article>
-    </div>
-  </div>
-</section>
-<section class="website-section website-faq" id="faq" aria-labelledby="faq-title">
-  <div class="container faq-grid">
-    <aside class="faq-aside reveal">
-      <span class="eyebrow">Before you get started</span>
-      <h2 class="section-title" id="faq-title">A few useful answers.</h2>
-      <p class="section-copy">Still unsure what your project needs? Tell us what you are trying to achieve and we will help define a sensible scope.</p>
-      <a class="btn btn-secondary" href="#contact" style="margin-top:22px">Ask About Your Project <svg aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-    </aside>
-    <div class="website-faq-list">
-      <article class="faq open"><h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="website-faq-answer-1"><span>How long does a website take?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="website-faq-answer-1" aria-hidden="false"><div><p>Timing depends on page scope, feedback and content readiness. We set a project schedule after discovery, including review points and what we need from you.</p></div></div></article>
-      <article class="faq"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-2"><span>What is included in the project?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="website-faq-answer-2" aria-hidden="true" inert><div><p>Your proposal lists the agreed pages, design and build work, setup, review rounds and handover. Any integrations or ongoing services are called out separately.</p></div></div></article>
-      <article class="faq"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-3"><span>Can you help with content and page planning?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="website-faq-answer-3" aria-hidden="true" inert><div><p>Yes. We can map the page structure and clarify what each page needs to say. Copywriting, photography and larger content work should be included in the agreed scope.</p></div></div></article>
-      <article class="faq"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-4"><span>How do revisions work?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="website-faq-answer-4" aria-hidden="true" inert><div><p>We agree review stages and feedback rounds in advance. One organised set of feedback per stage helps keep decisions clear and the project moving.</p></div></div></article>
-      <article class="faq"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-5"><span>What happens after launch?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="website-faq-answer-5" aria-hidden="true" inert><div><p>You receive a handover for the agreed work. Ongoing hosting, maintenance and future improvements depend on the support plan selected for your project.</p></div></div></article>
-      <article class="faq"><h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="website-faq-answer-6"><span>How is the project priced?</span><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button></h3><div class="faq-a" id="website-faq-answer-6" aria-hidden="true" inert><div><p>We price against the agreed pages, functionality, content needs and integrations. You receive a scoped proposal before work starts—no placeholder package prices.</p></div></div></article>
-    </div>
-  </div>
-  <script>
-    (function () {
-      var section = document.getElementById('faq');
-      if (!section) return;
-      section.addEventListener('click', function (event) {
-        var button = event.target.closest('.faq-q');
-        if (!button || !section.contains(button)) return;
-        event.stopPropagation();
-        var item = button.closest('.faq');
-        var open = !item.classList.contains('open');
-        section.querySelectorAll('.faq').forEach(function (faq) {
-          var trigger = faq.querySelector('.faq-q');
-          var answer = faq.querySelector('.faq-a');
-          var active = faq === item && open;
-          faq.classList.toggle('open', active);
-          trigger.setAttribute('aria-expanded', String(active));
-          answer.setAttribute('aria-hidden', String(!active));
-          answer.inert = !active;
-        });
-      }, true);
-    }());
-  </script>
-</section>
+<section class="w4-marquee-section" aria-label="Build a better digital experience"><div class="w4-marquee" aria-hidden="true"><div class="w4-marquee-track"><span>MAKE IT CLEAR</span><i>✳</i><span>MAKE IT CONNECTED</span><i>✳</i><span>MAKE IT COUNT</span><i>✳</i><span>MAKE IT CLEAR</span><i>✳</i><span>MAKE IT CONNECTED</span><i>✳</i><span>MAKE IT COUNT</span><i>✳</i></div></div></section>
+<section class="w4-section w4-capabilities" id="capabilities" aria-labelledby="w4-capabilities-title"><div class="container"><div class="w4-section-head w4-head-split"><div><span class="w4-kicker">03 / THE THOUGHTFUL DETAILS</span><h2 id="w4-capabilities-title">Small details.<br><em>Big difference.</em></h2></div><p>Everything works harder when it works together. Build a digital foundation that feels effortless to use and easy to grow.</p></div>
+ <div class="w4-bento"><article class="w4-bento-card w4-bento-photo"><img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1300&q=85" alt="Colorful modern graphic design inspiration" loading="lazy"><div><span>DESIGN WITH INTENTION</span><h3>Distinctive by design.</h3></div></article><article class="w4-bento-card w4-bento-number"><span class="w4-bento-symbol">↗</span><h3>Built to move<br>at your pace.</h3><p>Flexible foundations, made for what comes next.</p><span class="w4-number">01—04</span></article><article class="w4-bento-card w4-bento-light"><span class="w4-round-icon">✳</span><h3>Fast feels better.</h3><p>Thoughtful performance choices for smoother, quicker journeys.</p></article><article class="w4-bento-card w4-bento-dark"><span class="w4-kicker">THE CONNECTED FEELING</span><h3>Less busywork.<br>More momentum.</h3><div class="w4-flowline"><b>VISIT</b><i></i><b>ENQUIRE</b><i></i><b>FOLLOW UP</b></div></article></div>
+ </div></section>
+<section class="w4-section w4-visual-split" id="connected" aria-labelledby="w4-connected-title"><div class="container w4-split w4-split--reverse"><figure class="w4-image w4-image--landscape"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=85" alt="Light-filled team workspace designed for collaboration" loading="lazy"><span class="w4-photo-note"><b>ONE BRAND</b><span>From first click to follow-up.</span></span></figure><div class="w4-copy"><span class="w4-kicker">04 / EVERY PIECE IN ITS PLACE</span><h2 id="w4-connected-title">Your website is the hub.<br><em>Not another island.</em></h2><p>Bring discovery, conversations and customer insights into one considered experience. Your team gets a clearer picture; your customers get a smoother journey.</p><ul class="w4-check-list"><li><svg><use href="#i-check"/></svg>Clear paths from visit to enquiry</li><li><svg><use href="#i-check"/></svg>Tools that fit your real workflow</li><li><svg><use href="#i-check"/></svg>Room to evolve as you grow</li></ul><a class="w4-link" href="#contact">Map your customer journey <svg><use href="#i-arrow-up-right"/></svg></a></div></div></section>
+<section class="w4-section w4-steps" id="approach" aria-labelledby="w4-approach-title"><div class="container"><div class="w4-section-head w4-head-split"><div><span class="w4-kicker">05 / GOOD WORK, MADE SIMPLE</span><h2 id="w4-approach-title">A clear path.<br><em>From idea to live.</em></h2></div><p>No mystery hand-offs. Just thoughtful collaboration, clear decisions and steady progress at every stage.</p></div><div class="w4-step-track"><article><span>01</span><h3>Listen</h3><p>We get to know your goals, audience and ambitions.</p></article><article><span>02</span><h3>Imagine</h3><p>We shape the story, structure and visual direction.</p></article><article><span>03</span><h3>Make</h3><p>We bring the experience to life and refine the details.</p></article><article><span>04</span><h3>Launch</h3><p>We go live together, with a handover that makes sense.</p></article></div></div></section>
+<section class="w4-section w4-motion-section" id="momentum" aria-labelledby="w4-momentum-title"><div class="container w4-motion-inner"><div class="w4-motion-copy"><span class="w4-kicker">06 / DESIGNED FOR WHAT'S NEXT</span><h2 id="w4-momentum-title">Keep good things<br><em>in motion.</em></h2><p>A great website is never a dead end. It is a living part of your business, ready to learn, adapt and make the next opportunity easier to catch.</p><a class="w4-button" href="#contact">Let's make it happen <svg><use href="#i-arrow-up-right"/></svg></a></div><div class="w4-motion-art" aria-hidden="true"><div class="w4-motion-orbit orbit-one"></div><div class="w4-motion-orbit orbit-two"></div><div class="w4-motion-core">B4U</div><span class="w4-float-chip chip-a">IDEAS <b>↗</b></span><span class="w4-float-chip chip-b">MOMENTUM <b>✳</b></span><span class="w4-float-chip chip-c">GROWTH <b>＋</b></span><div class="w4-motion-path"></div></div></div></section>
+<section class="w4-section w4-final" id="next-step" aria-labelledby="w4-final-title"><div class="container w4-final-panel"><div><span class="w4-kicker">07 / YOUR NEXT CHAPTER STARTS HERE</span><h2 id="w4-final-title">Let's make your<br>next move <em>matter.</em></h2><p>Tell us where you want to go. We'll help you find a smart, human way to get there.</p></div><a class="w4-button" href="#contact">Start a conversation <svg><use href="#i-arrow-up-right"/></svg></a><span class="w4-final-orb" aria-hidden="true"></span></div></section>
+
 </main>
 <?php get_footer(); ?>
